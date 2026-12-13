@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://dqptg33p8gton"]
+
+[ext_resource type="Script" uid="uid://iivqe0t1iyom" path="res://Scripts/victory_label.gd" id="1_holoa"]
+[ext_resource type="Script" uid="uid://rbrhetqhfyde" path="res://Scripts/final_score1.gd" id="1_nmwxi"]
+[ext_resource type="Script" uid="uid://cwjh230risk8y" path="res://Scripts/final_score2.gd" id="2_aqgsl"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_nxbel"]
+font_size = 149
+
+[sub_resource type="LabelSettings" id="LabelSettings_gn5fc"]
+font_size = 45
+
+[sub_resource type="LabelSettings" id="LabelSettings_fqbb0"]
+font_size = 45
+
+[node name="Node2D" type="Node2D" unique_id=1728984866]
+
+[node name="VictoryLabel" type="Label" parent="." unique_id=2045469438]
+offset_left = 68.0
+offset_top = 93.0
+offset_right = 1100.0
+offset_bottom = 385.0
+text = "Player 1 Wins!"
+label_settings = SubResource("LabelSettings_nxbel")
+horizontal_alignment = 1
+script = ExtResource("1_holoa")
+
+[node name="P1Score" type="Label" parent="." unique_id=1553900099]
+offset_left = 95.0
+offset_top = 347.0
+offset_right = 562.0
+offset_bottom = 567.0
+text = "Player 1 Score:
+500"
+label_settings = SubResource("LabelSettings_gn5fc")
+horizontal_alignment = 1
+script = ExtResource("1_nmwxi")
+
+[node name="P2Score" type="Label" parent="." unique_id=970503643]
+offset_left = 575.0
+offset_top = 348.0
+offset_right = 1097.0
+offset_bottom = 571.0
+text = "Player 2 Score:
+500"
+label_settings = SubResource("LabelSettings_fqbb0")
+horizontal_alignment = 1
+script = ExtResource("2_aqgsl")

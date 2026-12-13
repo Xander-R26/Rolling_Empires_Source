@@ -1,0 +1,663 @@
+[gd_scene format=3 uid="uid://caj8rf0jr5ihx"]
+
+[ext_resource type="PackedScene" uid="uid://bdiwsqeyn1kdm" path="res://Scenes/Die.tscn" id="1_nlwqd"]
+[ext_resource type="PackedScene" uid="uid://brctuohtaashj" path="res://Scenes/Die_Slot.tscn" id="2_n5fpy"]
+[ext_resource type="Script" uid="uid://b4jqihj7sjv22" path="res://Scripts/Submit.gd" id="3_dvont"]
+[ext_resource type="Script" uid="uid://c6gcvxs8nfb2i" path="res://Scripts/Display.gd" id="4_1yta1"]
+[ext_resource type="Texture2D" uid="uid://b37b48ipdpe2f" path="res://Assets/Flask.png" id="5_2ale3"]
+[ext_resource type="Script" uid="uid://bnlvbaghbbkcj" path="res://Scripts/History_counter.gd" id="5_ogf7d"]
+[ext_resource type="Texture2D" uid="uid://bk1x3ii20s3a4" path="res://Assets/Scroll.png" id="6_gv6sk"]
+[ext_resource type="Texture2D" uid="uid://cdv6umdcedvex" path="res://Assets/Smiley.png" id="7_hgfcu"]
+[ext_resource type="Texture2D" uid="uid://b0v72sw0d4sic" path="res://Assets/Sword.png" id="8_3qf5g"]
+[ext_resource type="Texture2D" uid="uid://bk3pluus64p7w" path="res://Assets/Sparkles.png" id="9_3odvt"]
+[ext_resource type="Texture2D" uid="uid://bmkt8oe0scsh4" path="res://Assets/Coins.png" id="10_bida0"]
+[ext_resource type="Texture2D" uid="uid://c1tdppaa0eigi" path="res://Assets/Question.png" id="11_hgfcu"]
+[ext_resource type="Script" uid="uid://bxm1yy03q7vqe" path="res://Scripts/reroll_permission.gd" id="12_3odvt"]
+[ext_resource type="Script" uid="uid://dd6efveh7l0lu" path="res://Scripts/military_roll.gd" id="12_3qf5g"]
+[ext_resource type="Script" uid="uid://jk67ksytdn04" path="res://Scripts/economy_roll.gd" id="14_bida0"]
+[ext_resource type="Script" uid="uid://i8302jxkifpy" path="res://Scripts/history_roll.gd" id="15_bihrp"]
+[ext_resource type="Script" uid="uid://piqhpq5pklmk" path="res://Scripts/magic_roll.gd" id="16_823bh"]
+[ext_resource type="Script" uid="uid://clrigo604uyx7" path="res://Scripts/science_roll.gd" id="17_wj2r8"]
+[ext_resource type="Script" uid="uid://c50mbtqks7sb" path="res://Scripts/happiness_roll.gd" id="18_dttv8"]
+[ext_resource type="Script" uid="uid://c2ek3ovo6geue" path="res://Scripts/advance_permission.gd" id="19_7n7oi"]
+[ext_resource type="Script" uid="uid://q4u4bu8renht" path="res://Scripts/advance_military.gd" id="20_1lg15"]
+[ext_resource type="Script" uid="uid://cbc1bhbg7wutj" path="res://Scripts/advance_economy.gd" id="21_tjslx"]
+[ext_resource type="Script" uid="uid://di711turjdvta" path="res://Scripts/advance_history.gd" id="22_ogf7d"]
+[ext_resource type="Script" uid="uid://cnjxj7kiujav0" path="res://Scripts/advance_magic.gd" id="23_ntblx"]
+[ext_resource type="Script" uid="uid://nbv2tqdn710l" path="res://Scripts/advance_science.gd" id="24_xniam"]
+[ext_resource type="Script" uid="uid://bccranaokeeuo" path="res://Scripts/advance_happiness.gd" id="25_nahtt"]
+[ext_resource type="Script" uid="uid://cmdlyy88vciwe" path="res://Scripts/player_pass.gd" id="27_xniam"]
+[ext_resource type="Texture2D" uid="uid://b3vq2ejwkppli" path="res://Assets/Die1.png" id="28_nahtt"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_gn5fc"]
+font_size = 164
+
+[sub_resource type="LabelSettings" id="LabelSettings_nxbel"]
+font_size = 32
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_fqbb0"]
+font_size = 47
+
+[sub_resource type="LabelSettings" id="LabelSettings_ntblx"]
+font_size = 48
+
+[sub_resource type="LabelSettings" id="LabelSettings_314xw"]
+font_size = 299
+
+[sub_resource type="LabelSettings" id="LabelSettings_q4wty"]
+
+[node name="Node2D" type="Node2D" unique_id=1816769730]
+
+[node name="Military_Die" parent="." unique_id=1605835555 instance=ExtResource("1_nlwqd")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(220, 580)
+
+[node name="Happiness_Die" parent="." unique_id=1767537952 instance=ExtResource("1_nlwqd")]
+modulate = Color(0, 1, 0, 1)
+position = Vector2(370, 580)
+
+[node name="Science_Die" parent="." unique_id=883900068 instance=ExtResource("1_nlwqd")]
+modulate = Color(0, 0.5568628, 1, 1)
+position = Vector2(520, 580)
+
+[node name="Magic_Die" parent="." unique_id=2078142401 instance=ExtResource("1_nlwqd")]
+modulate = Color(0.7529412, 0, 1, 1)
+position = Vector2(670, 580)
+
+[node name="History_Die" parent="." unique_id=203557774 instance=ExtResource("1_nlwqd")]
+modulate = Color(0.9254902, 0.6862745, 0.23137255, 1)
+position = Vector2(820, 580)
+
+[node name="Economy_Die" parent="." unique_id=404926370 instance=ExtResource("1_nlwqd")]
+modulate = Color(1, 1, 0, 1)
+position = Vector2(970, 580)
+
+[node name="Node2D" parent="." unique_id=92284057 instance=ExtResource("2_n5fpy")]
+position = Vector2(66, 346)
+
+[node name="Node2D2" parent="." unique_id=1278109264 instance=ExtResource("2_n5fpy")]
+position = Vector2(65, 449)
+
+[node name="Node2D3" parent="." unique_id=1722714684 instance=ExtResource("2_n5fpy")]
+position = Vector2(143, 181)
+
+[node name="Node2D4" parent="." unique_id=1594438692 instance=ExtResource("2_n5fpy")]
+position = Vector2(229, 181)
+
+[node name="Node2D5" parent="." unique_id=629682841 instance=ExtResource("2_n5fpy")]
+position = Vector2(315, 181)
+
+[node name="Node2D6" parent="." unique_id=2103979124 instance=ExtResource("2_n5fpy")]
+position = Vector2(400, 181)
+
+[node name="Node2D7" parent="." unique_id=33619122 instance=ExtResource("2_n5fpy")]
+position = Vector2(485, 181)
+
+[node name="Node2D8" parent="." unique_id=1323542289 instance=ExtResource("2_n5fpy")]
+position = Vector2(569, 181)
+
+[node name="Node2D9" parent="." unique_id=432903164 instance=ExtResource("2_n5fpy")]
+position = Vector2(324, 386)
+
+[node name="Node2D11" parent="." unique_id=1036129581 instance=ExtResource("2_n5fpy")]
+position = Vector2(606, 391)
+
+[node name="Node2D12" parent="." unique_id=1718253516 instance=ExtResource("2_n5fpy")]
+position = Vector2(223, 60)
+
+[node name="Node2D13" parent="." unique_id=444615339 instance=ExtResource("2_n5fpy")]
+position = Vector2(567, 59)
+
+[node name="Node2D14" parent="." unique_id=417816054 instance=ExtResource("2_n5fpy")]
+position = Vector2(963, 180)
+
+[node name="Node2D18" parent="." unique_id=669641139 instance=ExtResource("2_n5fpy")]
+position = Vector2(1044, 180)
+
+[node name="Node2D15" parent="." unique_id=1319939554 instance=ExtResource("2_n5fpy")]
+position = Vector2(729, 181)
+
+[node name="Node2D16" parent="." unique_id=667594730 instance=ExtResource("2_n5fpy")]
+position = Vector2(813, 181)
+
+[node name="Node2D17" parent="." unique_id=194651988 instance=ExtResource("2_n5fpy")]
+position = Vector2(882, 391)
+
+[node name="Submit_Button" type="Button" parent="." unique_id=1118833169]
+offset_left = 1060.0
+offset_top = 609.0
+offset_right = 1123.0
+offset_bottom = 640.0
+text = "Submit"
+script = ExtResource("3_dvont")
+
+[node name="InvalidReminder" type="Label" parent="." unique_id=1320424448]
+visible = false
+z_index = 1
+offset_right = 1150.0
+offset_bottom = 647.0
+text = "Invalid
+Choices"
+label_settings = SubResource("LabelSettings_gn5fc")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="." unique_id=1604521683]
+offset_right = 131.0
+offset_bottom = 75.0
+script = ExtResource("4_1yta1")
+
+[node name="Label2" type="Label" parent="." unique_id=1367065475]
+z_index = -1
+offset_left = 880.0
+offset_top = 387.0
+offset_right = 918.0
+offset_bottom = 432.0
+text = "5+"
+label_settings = SubResource("LabelSettings_nxbel")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="." unique_id=1838884486]
+z_index = -1
+offset_left = 572.0
+offset_top = 357.0
+offset_right = 640.0
+offset_bottom = 426.0
+text = "4+"
+label_settings = SubResource("LabelSettings_fqbb0")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="." unique_id=679989620]
+z_index = -1
+offset_left = 109.0
+offset_top = 147.0
+offset_right = 177.0
+offset_bottom = 216.0
+text = "6+"
+label_settings = SubResource("LabelSettings_fqbb0")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label8" type="Label" parent="." unique_id=437156140]
+z_index = -1
+offset_left = 283.0
+offset_top = 148.0
+offset_right = 351.0
+offset_bottom = 217.0
+text = "6+"
+label_settings = SubResource("LabelSettings_fqbb0")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label9" type="Label" parent="." unique_id=1944706074]
+z_index = -1
+offset_left = 198.0
+offset_top = 148.0
+offset_right = 266.0
+offset_bottom = 217.0
+text = "6+"
+label_settings = SubResource("LabelSettings_fqbb0")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="." unique_id=1931524293]
+z_index = -1
+offset_left = 450.0
+offset_top = 147.0
+offset_right = 518.0
+offset_bottom = 216.0
+text = "6+"
+label_settings = SubResource("LabelSettings_fqbb0")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label7" type="Label" parent="." unique_id=1333165010]
+z_index = -1
+offset_left = 365.0
+offset_top = 146.0
+offset_right = 433.0
+offset_bottom = 215.0
+text = "6+"
+label_settings = SubResource("LabelSettings_fqbb0")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="." unique_id=78550751]
+z_index = -1
+offset_left = 533.0
+offset_top = 146.0
+offset_right = 601.0
+offset_bottom = 215.0
+text = "6+"
+label_settings = SubResource("LabelSettings_fqbb0")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label10" type="Label" parent="." unique_id=560274557]
+offset_left = 866.0
+offset_top = 282.0
+offset_right = 906.0
+offset_bottom = 349.0
+text = "3"
+label_settings = SubResource("LabelSettings_ntblx")
+script = ExtResource("5_ogf7d")
+
+[node name="Decor" type="Container" parent="." unique_id=1310956715]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Flask" type="Sprite2D" parent="Decor" unique_id=399149146]
+z_index = -2
+position = Vector2(521, 634)
+scale = Vector2(0.027093576, 0.022959184)
+texture = ExtResource("5_2ale3")
+
+[node name="Scroll" type="Sprite2D" parent="Decor" unique_id=1856236350]
+z_index = -2
+position = Vector2(820, 633)
+scale = Vector2(0.04296875, 0.04589843)
+texture = ExtResource("6_gv6sk")
+
+[node name="Smiley" type="Sprite2D" parent="Decor" unique_id=1387358036]
+modulate = Color(0, 0, 0, 1)
+z_index = -2
+position = Vector2(369.00003, 633.00006)
+scale = Vector2(0.015045349, 0.017106373)
+texture = ExtResource("7_hgfcu")
+
+[node name="Sword" type="Sprite2D" parent="Decor" unique_id=1265973130]
+z_index = -2
+position = Vector2(221, 634)
+scale = Vector2(0.04394531, 0.04589842)
+texture = ExtResource("8_3qf5g")
+
+[node name="Sparkles" type="Sprite2D" parent="Decor" unique_id=1342106956]
+z_index = -2
+position = Vector2(671.00006, 634)
+scale = Vector2(0.043945424, 0.044921875)
+texture = ExtResource("9_3odvt")
+
+[node name="Coins" type="Sprite2D" parent="Decor" unique_id=409278838]
+z_index = -2
+position = Vector2(971, 634)
+scale = Vector2(0.020663217, 0.024136178)
+texture = ExtResource("10_bida0")
+
+[node name="Sword2" type="Sprite2D" parent="Decor" unique_id=862407461]
+z_index = -2
+position = Vector2(224, 60)
+scale = Vector2(0.12890625, 0.125)
+texture = ExtResource("8_3qf5g")
+
+[node name="Sword3" type="Sprite2D" parent="Decor" unique_id=1471287470]
+z_index = -2
+position = Vector2(143.00002, 179)
+scale = Vector2(0.12890625, 0.125)
+texture = ExtResource("8_3qf5g")
+
+[node name="Smiley2" type="Sprite2D" parent="Decor" unique_id=87818237]
+modulate = Color(0, 0, 0, 1)
+z_index = -2
+position = Vector2(567.96875, 60.531258)
+scale = Vector2(0.05446204, 0.05528649)
+texture = ExtResource("7_hgfcu")
+
+[node name="Coins2" type="Sprite2D" parent="Decor" unique_id=837811325]
+z_index = -2
+position = Vector2(65, 449.5)
+scale = Vector2(0.06530613, 0.06605694)
+texture = ExtResource("10_bida0")
+
+[node name="Coins3" type="Sprite2D" parent="Decor" unique_id=2003959073]
+z_index = -2
+position = Vector2(568.99994, 183.00003)
+scale = Vector2(0.06530613, 0.06605694)
+texture = ExtResource("10_bida0")
+
+[node name="Flask2" type="Sprite2D" parent="Decor" unique_id=1977271420]
+z_index = -2
+position = Vector2(48.25, 330.25)
+scale = Vector2(0.046182264, 0.042346954)
+texture = ExtResource("5_2ale3")
+
+[node name="Sparkles2" type="Sprite2D" parent="Decor" unique_id=1608743229]
+z_index = -2
+position = Vector2(82, 362)
+scale = Vector2(0.08203125, 0.08203126)
+texture = ExtResource("9_3odvt")
+
+[node name="Scroll2" type="Sprite2D" parent="Decor" unique_id=1546244190]
+z_index = -2
+position = Vector2(867.5, 375)
+scale = Vector2(0.06835936, 0.066406265)
+texture = ExtResource("6_gv6sk")
+
+[node name="Smiley3" type="Sprite2D" parent="Decor" unique_id=572102396]
+modulate = Color(0, 0, 0, 1)
+z_index = -2
+position = Vector2(729.625, 180.375)
+scale = Vector2(0.055441055, 0.055441055)
+texture = ExtResource("7_hgfcu")
+
+[node name="Smiley5" type="Sprite2D" parent="Decor" unique_id=727867827]
+modulate = Color(0, 0, 0, 1)
+z_index = -2
+position = Vector2(976.8125, 193.8125)
+scale = Vector2(0.03431572, 0.034315743)
+texture = ExtResource("7_hgfcu")
+
+[node name="Smiley4" type="Sprite2D" parent="Decor" unique_id=1420624828]
+modulate = Color(0, 0, 0, 1)
+z_index = -2
+position = Vector2(229, 181)
+scale = Vector2(0.055441055, 0.055441055)
+texture = ExtResource("7_hgfcu")
+
+[node name="Question" type="Sprite2D" parent="Decor" unique_id=362006500]
+z_index = -2
+position = Vector2(812.75, 180.75)
+scale = Vector2(0.05708327, 0.05708333)
+texture = ExtResource("11_hgfcu")
+
+[node name="Question2" type="Sprite2D" parent="Decor" unique_id=1437233800]
+z_index = -2
+position = Vector2(324.25, 385.75)
+scale = Vector2(0.05625001, 0.057083365)
+texture = ExtResource("11_hgfcu")
+
+[node name="Sparkles3" type="Sprite2D" parent="Decor" unique_id=1890425794]
+z_index = -2
+position = Vector2(606, 390.5)
+scale = Vector2(0.13281251, 0.13476561)
+texture = ExtResource("9_3odvt")
+
+[node name="Sparkles4" type="Sprite2D" parent="Decor" unique_id=1183835763]
+z_index = -2
+position = Vector2(400, 181)
+scale = Vector2(0.13281251, 0.13476561)
+texture = ExtResource("9_3odvt")
+
+[node name="Flask3" type="Sprite2D" parent="Decor" unique_id=418233854]
+z_index = -2
+position = Vector2(315.25, 180.50002)
+scale = Vector2(0.083128095, 0.072448954)
+texture = ExtResource("5_2ale3")
+
+[node name="Scroll3" type="Sprite2D" parent="Decor" unique_id=794934641]
+z_index = -2
+position = Vector2(485.5, 181.25)
+scale = Vector2(0.13476568, 0.1357422)
+texture = ExtResource("6_gv6sk")
+
+[node name="Sword4" type="Sprite2D" parent="Decor" unique_id=2020814820]
+z_index = -2
+position = Vector2(949.75, 166.5)
+scale = Vector2(0.083008036, 0.08398437)
+texture = ExtResource("8_3qf5g")
+
+[node name="Flask4" type="Sprite2D" parent="Decor" unique_id=152018767]
+z_index = -2
+position = Vector2(1027, 163.00002)
+scale = Vector2(0.04187182, 0.034693867)
+texture = ExtResource("5_2ale3")
+
+[node name="Coins4" type="Sprite2D" parent="Decor" unique_id=1065633077]
+z_index = -2
+position = Vector2(1061.5, 197.49998)
+scale = Vector2(0.03571449, 0.035569064)
+texture = ExtResource("10_bida0")
+
+[node name="Rerolls" type="Area2D" parent="." unique_id=693414535]
+script = ExtResource("12_3odvt")
+
+[node name="Military_roll" type="Button" parent="Rerolls" unique_id=362218703]
+offset_left = 193.0
+offset_top = 516.0
+offset_right = 243.0
+offset_bottom = 547.0
+text = "reroll"
+script = ExtResource("12_3qf5g")
+
+[node name="Economy_roll" type="Button" parent="Rerolls" unique_id=1507166103]
+offset_left = 947.0
+offset_top = 515.0
+offset_right = 997.0
+offset_bottom = 546.0
+text = "reroll"
+script = ExtResource("14_bida0")
+
+[node name="History_roll" type="Button" parent="Rerolls" unique_id=1679631652]
+offset_left = 794.0
+offset_top = 515.0
+offset_right = 844.0
+offset_bottom = 546.0
+text = "reroll"
+script = ExtResource("15_bihrp")
+
+[node name="Magic_roll" type="Button" parent="Rerolls" unique_id=1438187069]
+offset_left = 646.0
+offset_top = 515.0
+offset_right = 696.0
+offset_bottom = 546.0
+text = "reroll"
+script = ExtResource("16_823bh")
+
+[node name="Science_roll" type="Button" parent="Rerolls" unique_id=287772304]
+offset_left = 496.0
+offset_top = 516.0
+offset_right = 546.0
+offset_bottom = 547.0
+text = "reroll"
+script = ExtResource("17_wj2r8")
+
+[node name="Happiness_roll" type="Button" parent="Rerolls" unique_id=1438384237]
+offset_left = 345.0
+offset_top = 518.0
+offset_right = 395.0
+offset_bottom = 549.0
+text = "reroll"
+script = ExtResource("18_dttv8")
+
+[node name="Advances" type="Area2D" parent="." unique_id=978761781]
+script = ExtResource("19_7n7oi")
+
+[node name="Advance_military" type="Button" parent="Advances" unique_id=656453292]
+offset_left = 181.0
+offset_top = 489.0
+offset_right = 255.0
+offset_bottom = 520.0
+text = "Advance"
+script = ExtResource("20_1lg15")
+
+[node name="Advance_economy" type="Button" parent="Advances" unique_id=1429978031]
+offset_left = 935.0
+offset_top = 489.0
+offset_right = 1009.0
+offset_bottom = 520.0
+text = "Advance"
+script = ExtResource("21_tjslx")
+
+[node name="Advance_history" type="Button" parent="Advances" unique_id=1480630658]
+offset_left = 782.0
+offset_top = 490.0
+offset_right = 856.0
+offset_bottom = 521.0
+text = "Advance"
+script = ExtResource("22_ogf7d")
+
+[node name="Advance_magic" type="Button" parent="Advances" unique_id=2029054040]
+offset_left = 634.0
+offset_top = 487.0
+offset_right = 708.0
+offset_bottom = 518.0
+text = "Advance"
+script = ExtResource("23_ntblx")
+
+[node name="Advance_science" type="Button" parent="Advances" unique_id=1183832092]
+offset_left = 486.0
+offset_top = 491.0
+offset_right = 560.0
+offset_bottom = 522.0
+text = "Advance"
+script = ExtResource("24_xniam")
+
+[node name="Advance_happiness" type="Button" parent="Advances" unique_id=465020495]
+offset_left = 330.0
+offset_top = 492.0
+offset_right = 404.0
+offset_bottom = 523.0
+text = "Advance"
+script = ExtResource("25_nahtt")
+
+[node name="Player_pass" type="Area2D" parent="." unique_id=749340615]
+visible = false
+z_index = 2
+script = ExtResource("27_xniam")
+
+[node name="Sprite2D" type="Sprite2D" parent="Player_pass" unique_id=639166644]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(580.5, 340.5)
+scale = Vector2(39.53125, 24.90625)
+texture = ExtResource("28_nahtt")
+
+[node name="Label" type="Label" parent="Player_pass" unique_id=72588793]
+offset_right = 1151.0
+offset_bottom = 648.0
+text = "Player 1"
+label_settings = SubResource("LabelSettings_314xw")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label11" type="Label" parent="." unique_id=1021434081]
+offset_left = 115.0
+offset_top = 311.0
+offset_right = 271.0
+offset_bottom = 386.0
+text = "RESEARCH
+Gain resources equal 
+to the die"
+label_settings = SubResource("LabelSettings_q4wty")
+
+[node name="Label18" type="Label" parent="." unique_id=1316006508]
+offset_left = 109.0
+offset_top = 226.0
+offset_right = 611.0
+offset_bottom = 301.0
+text = "BUILD A TEMPLE
+Spend 10 resources -- gain 300 points"
+label_settings = SubResource("LabelSettings_q4wty")
+
+[node name="Label16" type="Label" parent="." unique_id=49186344]
+offset_left = 273.0
+offset_top = 22.0
+offset_right = 440.0
+offset_bottom = 97.0
+text = "GO TO WAR
+competitive: winner
+steals 10 points per number
+above loser"
+label_settings = SubResource("LabelSettings_q4wty")
+
+[node name="Label19" type="Label" parent="." unique_id=165451087]
+offset_left = 663.0
+offset_top = 223.0
+offset_right = 880.0
+offset_bottom = 324.0
+text = "THROW A FESTIVAL
+Spend 10 resources -- Gain 
+100 points // disabled for 
+a turn"
+label_settings = SubResource("LabelSettings_q4wty")
+
+[node name="Label20" type="Label" parent="." unique_id=1897217281]
+offset_left = 927.0
+offset_top = 226.0
+offset_right = 1144.0
+offset_bottom = 327.0
+text = "EXPAND TERRITORY
+Spend 2 resources --
+Gain points (more per time
+this action has been taken)"
+label_settings = SubResource("LabelSettings_q4wty")
+
+[node name="Label17" type="Label" parent="." unique_id=698864989]
+offset_left = 614.0
+offset_top = 15.0
+offset_right = 831.0
+offset_bottom = 116.0
+text = "SPREAD PROPAGANDA
+competitive: winner steals
+3 resources from loser"
+label_settings = SubResource("LabelSettings_q4wty")
+
+[node name="Label13" type="Label" parent="." unique_id=934767781]
+offset_left = 367.0
+offset_top = 349.0
+offset_right = 534.0
+offset_bottom = 424.0
+text = "FOCUS EFFORTS
+gain 1 reroll next
+turn"
+label_settings = SubResource("LabelSettings_q4wty")
+
+[node name="Label14" type="Label" parent="." unique_id=67536342]
+offset_left = 657.0
+offset_top = 353.0
+offset_right = 824.0
+offset_bottom = 428.0
+text = "ADVANCE EFFORTS
+next turn, make
+1 die a 6"
+label_settings = SubResource("LabelSettings_q4wty")
+
+[node name="Label15" type="Label" parent="." unique_id=749644732]
+offset_left = 929.0
+offset_top = 355.0
+offset_right = 1096.0
+offset_bottom = 430.0
+text = "RECORD HISTORY
+increase counter
+when it reaches 0, 
+lose 50 points"
+label_settings = SubResource("LabelSettings_q4wty")
+
+[node name="Label12" type="Label" parent="." unique_id=1381084272]
+offset_left = 110.0
+offset_top = 415.0
+offset_right = 266.0
+offset_bottom = 490.0
+text = "Collect Taxes
+Gain resources equal 
+to the die"
+label_settings = SubResource("LabelSettings_q4wty")
+
+[connection signal="invalid" from="Submit_Button" to="Submit_Button" method="_on_invalid"]
+[connection signal="pressed" from="Submit_Button" to="Submit_Button" method="_on_pressed"]
+[connection signal="valid_input" from="Submit_Button" to="Submit_Button" method="_on_valid_input"]
+[connection signal="pressed" from="Rerolls/Military_roll" to="Rerolls/Military_roll" method="_on_pressed"]
+[connection signal="pressed" from="Rerolls/Military_roll" to="Rerolls" method="_on_military_roll_pressed"]
+[connection signal="pressed" from="Rerolls/Economy_roll" to="Rerolls/Economy_roll" method="_on_pressed"]
+[connection signal="pressed" from="Rerolls/Economy_roll" to="Rerolls" method="_on_economy_roll_pressed"]
+[connection signal="pressed" from="Rerolls/History_roll" to="Rerolls/History_roll" method="_on_pressed"]
+[connection signal="pressed" from="Rerolls/History_roll" to="Rerolls" method="_on_history_roll_pressed"]
+[connection signal="pressed" from="Rerolls/Magic_roll" to="Rerolls/Magic_roll" method="_on_pressed"]
+[connection signal="pressed" from="Rerolls/Magic_roll" to="Rerolls" method="_on_magic_roll_pressed"]
+[connection signal="pressed" from="Rerolls/Science_roll" to="Rerolls/Science_roll" method="_on_pressed"]
+[connection signal="pressed" from="Rerolls/Science_roll" to="Rerolls" method="_on_science_roll_pressed"]
+[connection signal="pressed" from="Rerolls/Happiness_roll" to="Rerolls/Happiness_roll" method="_on_pressed"]
+[connection signal="pressed" from="Rerolls/Happiness_roll" to="Rerolls" method="_on_happiness_roll_pressed"]
+[connection signal="pressed" from="Advances/Advance_military" to="Advances" method="_on_military_roll_pressed"]
+[connection signal="pressed" from="Advances/Advance_military" to="Advances/Advance_military" method="_on_pressed"]
+[connection signal="pressed" from="Advances/Advance_economy" to="Advances" method="_on_economy_roll_pressed"]
+[connection signal="pressed" from="Advances/Advance_economy" to="Advances/Advance_economy" method="_on_pressed"]
+[connection signal="pressed" from="Advances/Advance_history" to="Advances" method="_on_history_roll_pressed"]
+[connection signal="pressed" from="Advances/Advance_history" to="Advances/Advance_history" method="_on_pressed"]
+[connection signal="pressed" from="Advances/Advance_magic" to="Advances" method="_on_magic_roll_pressed"]
+[connection signal="pressed" from="Advances/Advance_magic" to="Advances/Advance_magic" method="_on_pressed"]
+[connection signal="pressed" from="Advances/Advance_science" to="Advances" method="_on_science_roll_pressed"]
+[connection signal="pressed" from="Advances/Advance_science" to="Advances/Advance_science" method="_on_pressed"]
+[connection signal="pressed" from="Advances/Advance_happiness" to="Advances" method="_on_happiness_roll_pressed"]
+[connection signal="pressed" from="Advances/Advance_happiness" to="Advances/Advance_happiness" method="_on_pressed"]

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://brctuohtaashj"]
+
+[ext_resource type="Texture2D" uid="uid://cycx8hsh74p0v" path="res://Assets/Dice Slot.png" id="1_3tvu2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nxbel"]
+
+[node name="Node2D" type="Node2D" unique_id=92284057]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=496462247]
+scale = Vector2(2.447, 2.447)
+texture = ExtResource("1_3tvu2")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=323784186]
+scale = Vector2(3.91, 3.91)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2139496135]
+shape = SubResource("RectangleShape2D_nxbel")

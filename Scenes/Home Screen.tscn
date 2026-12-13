@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://b44u0sy3a82bj"]
+
+[ext_resource type="Script" uid="uid://c25q8cwoaqybp" path="res://Scripts/turnNum.gd" id="1_tv1a7"]
+[ext_resource type="Script" uid="uid://du373k26jydf6" path="res://Scripts/StartGame.gd" id="2_644qn"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_nxbel"]
+font_size = 86
+
+[sub_resource type="LabelSettings" id="LabelSettings_fqbb0"]
+font_size = 53
+
+[node name="Node2D" type="Node2D" unique_id=1180565266]
+
+[node name="HSlider" type="HSlider" parent="." unique_id=992967923]
+offset_left = 132.0
+offset_top = 389.0
+offset_right = 1042.0
+offset_bottom = 582.0
+min_value = 5.0
+max_value = 50.0
+step = 5.0
+value = 5.0
+tick_count = 10
+script = ExtResource("1_tv1a7")
+
+[node name="Label" type="Label" parent="." unique_id=1796599265]
+offset_left = 301.0
+offset_top = 18.0
+offset_right = 857.0
+offset_bottom = 277.0
+text = "Rolling
+Empires"
+label_settings = SubResource("LabelSettings_nxbel")
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=1830324007]
+offset_left = 518.0
+offset_top = 529.0
+offset_right = 667.0
+offset_bottom = 615.0
+text = "Start
+Game"
+script = ExtResource("2_644qn")
+
+[node name="Label2" type="Label" parent="." unique_id=1551471919]
+offset_left = 283.0
+offset_top = 361.0
+offset_right = 899.0
+offset_bottom = 453.0
+text = "Turn Count: 5"
+label_settings = SubResource("LabelSettings_fqbb0")
+horizontal_alignment = 1
+
+[connection signal="value_changed" from="HSlider" to="HSlider" method="_on_value_changed"]
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]

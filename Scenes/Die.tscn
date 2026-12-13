@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://bdiwsqeyn1kdm"]
+
+[ext_resource type="Script" uid="uid://dfqkv1g8felx1" path="res://Scripts/Roll.gd" id="1_6a1l2"]
+[ext_resource type="Texture2D" uid="uid://c6qrtioi5s2q0" path="res://Assets/Die6.png" id="1_p8l45"]
+[ext_resource type="Script" uid="uid://ya8l5q7lis32" path="res://Scripts/drag_and_drop.gd" id="2_uy63p"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fqbb0"]
+
+[node name="Node2D" type="Node2D" unique_id=1605835555]
+script = ExtResource("1_6a1l2")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=107413452]
+input_pickable = true
+script = ExtResource("2_uy63p")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=21672808]
+position = Vector2(0, 0.09)
+scale = Vector2(2.44665, 2.44665)
+texture = ExtResource("1_p8l45")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1499648924]
+scale = Vector2(3.9397502, 3.9397502)
+shape = SubResource("RectangleShape2D_fqbb0")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1112587889]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Area2D" unique_id=881450450]
+scale = Vector2(3.9397502, 3.9397502)
+shape = SubResource("RectangleShape2D_fqbb0")
+
+[connection signal="input_event" from="StaticBody2D" to="StaticBody2D" method="_on_StaticBody2D_input_event"]
+[connection signal="area_entered" from="Area2D" to="StaticBody2D" method="_on_area_2d_area_entered"]
+[connection signal="area_exited" from="Area2D" to="StaticBody2D" method="_on_area_2d_area_exited"]
