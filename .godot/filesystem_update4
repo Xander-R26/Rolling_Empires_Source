@@ -1,0 +1,11 @@
+res://Scenes/turnNum.gd
+res://Scenes/Home Screen.tscn
+res://Scripts/StartGame.gd
+res://Scripts/turnNum.gd
+res://Scenes/Player2.tscn
+res://Scripts/Submit_P2.gd
+res://Scripts/advancesP2.gd
+res://Scripts/advance_permission.gd
+res://Scripts/Data_Tracker.gd
+res://Scenes/Victory Screen.tscn
+res://Scripts/victory_label.gd
